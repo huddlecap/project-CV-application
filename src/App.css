@@ -1,0 +1,145 @@
+/* ---------- Form Styling ---------- */
+form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  box-sizing: border-box;
+  background-color: #fff; 
+  padding: 30px;         
+  border-radius: 8px;
+}
+
+/* ---------- Labels ---------- */
+form label {
+  display: block;
+  text-align: left;
+  margin-top: 5px;
+  color: #333; /* darker for readability */
+}
+
+/* ---------- Inputs ---------- */
+input,
+textarea {
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+  width: 100%;
+  box-sizing: border-box;
+  background-color: #fff;
+  color: #333;
+  margin-top:5px;
+  margin-bottom:10px;
+}
+
+textarea {
+  resize: vertical;
+}
+
+/* ---------- Back / Next Buttons ---------- */
+.form-navigation {
+  display: flex;
+  gap:100px;
+  margin:10px 30px;
+}
+
+/* ---------- CV Preview ---------- */
+.cv-header h1 {
+  font-size: 36px;
+  margin-bottom: 20px; 
+  margin-top:70px;
+  color: #08060d;
+}
+.contact-info {
+  display: flex;             
+  justify-content: flex-start;    
+  gap: 20px;                 
+  margin: 12px 0;            
+  font-size: 14px;
+  color: #6b6375;
+  border-bottom: 2px solid #007bff;
+}
+
+.cv-header h2 {
+  font-size: 22px;
+  margin-bottom: 12px;
+  color: #6b6375;
+  font-weight: 500;
+}
+
+/* Align General info in preview to left */
+.cv-section.general .cv-item {
+  text-align: left;
+}
+
+/* ---------- CV Section Headings ---------- */
+.cv-section h3 {
+  font-size: 20px;
+  margin-bottom: 12px;
+  border-bottom: 2px solid #007bff;
+  display: inline-block;
+  padding-bottom: 4px;
+  color: #08060d;
+}
+
+/* ---------- CV Items ---------- */
+.cv-item {
+  margin-bottom: 12px;
+}
+
+.cv-item strong {
+  font-weight: 600;
+  color: #333;
+}
+
+.cv-item p {
+  margin: 4px 0 0 0;
+  font-size: 14px;
+  color: #4a4a4a;
+}
+
+/* ---------- Buttons ---------- */
+button {
+  margin: 10px auto;    
+  padding: 8px 24px;      
+  border-radius: 6px;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+.cv-preview {
+  text-align:left;
+  width: 210mm;        
+  min-height: 297mm;      
+  max-width: 100%;        
+  margin: 20px auto;  
+  padding: 50px;          
+  border: 1px solid #e5e4e7;
+  background: #fdfdfd;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+  box-sizing: border-box;
+}
+
+/* ---------- Edit Button ---------- */
+.edit-btn {
+  display: block;
+  margin: 0 auto;
+  margin-top:30px;
+  background-color: #ff5c5c;
+}
+
+.edit-btn:hover {
+  background-color: #e03b3b;
+}
+
+
+
+
